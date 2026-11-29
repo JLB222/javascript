@@ -20148,3 +20148,9 @@ function giveThanks() {
 function duckDuckGoose_1352(players, goose) {
   return players[(goose-1) % players.length].name
 }
+
+//Day 1353
+//r
+function repVowels_1353(str) {
+  return str.replace(/[aeiou]/gi, "!")
+}
