@@ -20159,3 +20159,9 @@ function repVowels_1353(str) {
 function spacify_1354(str) {
   return str.split("").join(" ")
 }
+
+//Day 1355
+//r
+function digits_1354(n) {
+  return n.toString().length
+}
