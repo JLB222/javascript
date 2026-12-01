@@ -20154,6 +20154,7 @@ function duckDuckGoose_1352(players, goose) {
 function repVowels_1353(str) {
   return str.replace(/[aeiou]/gi, "!")
 }
+
 //Day 1354
 //r
 function spacify_1354(str) {
@@ -20161,25 +20162,42 @@ function spacify_1354(str) {
 }
 
 //Day 1355
+function fizzbuzz_1355(num) {
+  for (let i = 0; i < num; i++) {
+    if (i & 15 === 0) {
+      console.log("Fizzbuzz") 
+    } else
+    if (i & 5 === 0) {
+      console.log("Buzz")
+    } else 
+    if (i & 3 === 0) {
+      console.log("Fizz")
+    } else {
+      console.log(i)
+    }
+  }
+}
+
+//Day 1356
 //r
 function digits_1354(n) {
   return n.toString().length
 }
 
-//Day 1356
+//Day 1357
 //r
 function repVowels_1356(str) {
   return str.replace(/[aeiou]/gi, "")
 }
 
-//Day 1357
+//Day 1358
 //r
 
 function to_nato(words) {
   return words.split('').filter(char => char !== ' ').map(char => NATO[char.toUpperCase()] || char).join(' ');
 }
 
-//Day 1358
+//Day 1359
 //base 4 counting
 function shadok(num) {
   const words = ["GA", "BU", "ZO", "MEU"];
