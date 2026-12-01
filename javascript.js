@@ -20154,3 +20154,9 @@ function duckDuckGoose_1352(players, goose) {
 function repVowels_1353(str) {
   return str.replace(/[aeiou]/gi, "!")
 }
+
+//Day 1354
+//r
+function digits_1354(n) {
+  return n.toString().length
+}
