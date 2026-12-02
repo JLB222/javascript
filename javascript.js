@@ -20165,3 +20165,9 @@ function spacify_1354(str) {
 function digits_1354(n) {
   return n.toString().length
 }
+
+//Day 1356
+//r
+function repVowels_1356(str) {
+  return str.replace(/[aeiou]/gi, "")
+}
