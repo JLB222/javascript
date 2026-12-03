@@ -20171,3 +20171,10 @@ function digits_1354(n) {
 function repVowels_1356(str) {
   return str.replace(/[aeiou]/gi, "")
 }
+
+//Day 1357
+//r
+
+function to_nato(words) {
+  return words.split('').filter(char => char !== ' ').map(char => NATO[char.toUpperCase()] || char).join(' ');
+}
