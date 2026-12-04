@@ -20178,3 +20178,14 @@ function repVowels_1356(str) {
 function to_nato(words) {
   return words.split('').filter(char => char !== ' ').map(char => NATO[char.toUpperCase()] || char).join(' ');
 }
+
+//Day 1358
+//base 4 counting
+function shadok(num) {
+  const words = ["GA", "BU", "ZO", "MEU"];
+  return num
+    .toString(4)
+    .split('')
+    .map(d => words[d])
+    .join('');
+}
