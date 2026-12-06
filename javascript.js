@@ -20207,3 +20207,18 @@ function shadok(num) {
     .map(d => words[d])
     .join('');
 }
+
+//Day 1360
+//r
+function isConsecutive_1360(str){
+  let elements = new Set()
+  for (let i = 0; i < str.length; i++) {
+    if (elements.has(str[i])) {
+      return false
+    }
+    if (str[i] !== str[i+1]) {
+      elements.add(str[i])
+    }
+  }
+  return true
+}
