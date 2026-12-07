@@ -20222,3 +20222,9 @@ function isConsecutive_1360(str){
   }
   return true
 }
+
+//Day 1361
+//r
+function greet_1361(str) {
+  return `Hello ${str[0].toUpperCase() + str.toLowerCase().slice(1)}!`
+}
