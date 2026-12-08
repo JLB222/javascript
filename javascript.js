@@ -20228,3 +20228,9 @@ function isConsecutive_1360(str){
 function greet_1361(str) {
   return `Hello ${str[0].toUpperCase() + str.toLowerCase().slice(1)}!`
 }
+
+//Day 1362
+//r
+function isRubyComing_1362(list) {
+  return list.some(entry => entry.language === "Ruby")
+}
