@@ -20234,3 +20234,14 @@ function greet_1361(str) {
 function isRubyComing_1362(list) {
   return list.some(entry => entry.language === "Ruby")
 }
+
+//Day 1363
+//r
+function arithmetic_1363(a, b, operator){
+  switch (operator) {
+      case "add": return a+b; break;
+      case "subtract": return a-b; break;
+      case "multiply": return a*b; break;
+      case "divide" : return a/b; break;
+  }
+}
