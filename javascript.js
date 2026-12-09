@@ -20245,3 +20245,11 @@ function arithmetic_1363(a, b, operator){
       case "divide" : return a/b; break;
   }
 }
+
+//Day 1364
+//7 - Stalin Sort - https://www.codewars.com/kata/699af631058f5c12b04f4efe/train/javascript
+function stalinSort(arr) {
+  for (let i = 1; i < arr.length; i++) {
+    arr[i] >= arr[i - 1] || arr.splice(i--, 1);
+  }
+}
