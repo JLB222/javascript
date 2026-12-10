@@ -20253,3 +20253,9 @@ function stalinSort(arr) {
     arr[i] >= arr[i - 1] || arr.splice(i--, 1);
   }
 }
+
+//Day 1365
+//r
+function sortGiftCode_1365(code){
+  return code.split("").sort().join("")
+}
