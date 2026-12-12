@@ -20285,3 +20285,18 @@ function giveChange_1365(amount) {
   
   return result;
 }
+
+//Day 1366
+//r
+function outed_1366(meet, boss){
+  let total = 0
+  let teamSize = Object.keys(meet).length
+  for (let person in meet) {
+    if (person === boss) {
+      total += (meet[person] *2)
+    } else {
+      total += meet[person]
+    }
+  }
+  return total / teamSize <= 5 ? "Get Out Now!" : "Nice Work Champ!"
+}
