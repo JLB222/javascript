@@ -20300,3 +20300,9 @@ function outed_1366(meet, boss){
   }
   return total / teamSize <= 5 ? "Get Out Now!" : "Nice Work Champ!"
 }
+
+//Day 1367
+//r
+function countStr_1367(str1,str2) {
+  return str1.split(str2).length -1
+}
