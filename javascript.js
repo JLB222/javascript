@@ -20306,3 +20306,15 @@ function outed_1366(meet, boss){
 function countStr_1367(str1,str2) {
   return str1.split(str2).length -1
 }
+
+//Day 1387
+//7 - clothes size number converter - https://www.codewars.com/kata/667dfbaa4570b2db26aedc8c/train/javascript
+function sizeToNumber_1387(size) {
+  if (size == "s") return 36;
+  if (size == "m") return 38;
+  if (size == "l") return 40;
+  const x = size.match(/x/g)?.length; //this could error for inputs like xxlxx, which should be invalid
+  if (/^x+s$/.test(size)) return 36 - (x * 2);
+  if (/^x+l$/.test(size)) return 40 + (x * 2);
+  return null
+}
