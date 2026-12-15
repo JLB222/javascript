@@ -20318,3 +20318,17 @@ function sizeToNumber_1387(size) {
   if (/^x+l$/.test(size)) return 40 + (x * 2);
   return null
 }
+
+//Day 1388
+//two sum
+function two_sum_1388(arr,target) {
+  const hash = new Map()
+  for (let i = 0; i < arr.length; i++) {
+    let diff = target - arr[i]
+    if (hash.has(diff)) {
+      return [hash.get(diff), i]
+    } else {
+      hash.set(arr[i], i)
+    }
+  }
+}
