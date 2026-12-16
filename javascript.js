@@ -20332,3 +20332,9 @@ function two_sum_1388(arr,target) {
     }
   }
 }
+
+//Day 1389
+//automorphic review
+function automorphic_1389(n){
+  return `${n * n}`.endsWith(n) ? "Automorphic" : "Not!!"
+}
