@@ -20338,3 +20338,17 @@ function two_sum_1388(arr,target) {
 function automorphic_1389(n){
   return `${n * n}`.endsWith(n) ? "Automorphic" : "Not!!"
 }
+
+//Day 1390
+//7 - Wrapping Paper - https://www.codewars.com/kata/69ea4c6708b1c58c36ac735a/train/javascript
+function wrappingPaper(boxes) {
+  let result = 0
+  for (let i = 0; i < boxes.length; i++) {
+    let frontNback = (boxes[i][1] * boxes[i][2])
+    let rightNleft = (boxes[i][0] * boxes[i][2])
+    let topNbottom = (boxes[i][0] * boxes[i][1])
+    result += (frontNback + rightNleft + topNbottom) * 2 //surface area of sides
+    result += Math.min(frontNback, rightNleft, topNbottom) //slack; area of smallest side
+  }
+  return result
+}
