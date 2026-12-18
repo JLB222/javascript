@@ -20352,3 +20352,9 @@ function wrappingPaper(boxes) {
   }
   return result
 }
+
+//Day 1391
+//7 
+function circleMender(content) {
+  return content.replace(/\#.+\#/g, m => '#'.repeat(m.length))
+}
