@@ -20358,3 +20358,9 @@ function wrappingPaper(boxes) {
 function circleMender(content) {
   return content.replace(/\#.+\#/g, m => '#'.repeat(m.length))
 }
+
+//Day 1392
+//last caretaker
+function lastOne() {
+  return true
+}
