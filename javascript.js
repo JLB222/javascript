@@ -20372,3 +20372,9 @@ function bottles(num) {
     console.log(`${i} ${i === 1 ? "bottle" : "bottles"} of beer on the wall, ${i} ${i === 1 ? "bottle" : "bottles"} of beer!  Take one down, pass it around, ${i-1} ${i-1 === 1 ? "bottle" : "bottles"} of beer on the wall.`)
   }
 }
+
+//Day 1394
+//r
+function circleArea_1394(circle){
+  return (Math.PI * circle.radius **2)
+}
