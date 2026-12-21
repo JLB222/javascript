@@ -20364,3 +20364,11 @@ function circleMender(content) {
 function lastOne() {
   return true
 }
+
+//Day 1393
+//r
+function bottles(num) {
+  for (let i = num; i > 0; i--) {
+    console.log(`${i} ${i === 1 ? "bottle" : "bottles"} of beer on the wall, ${i} ${i === 1 ? "bottle" : "bottles"} of beer!  Take one down, pass it around, ${i-1} ${i-1 === 1 ? "bottle" : "bottles"} of beer on the wall.`)
+  }
+}
