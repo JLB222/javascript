@@ -20378,3 +20378,20 @@ function bottles(num) {
 function circleArea_1394(circle){
   return (Math.PI * circle.radius **2)
 }
+
+//Day 1395
+//cr - Harada Helper
+// Clear only completion states when the user starts a new day.
+resetButton.addEventListener("click", () => {
+  // Uncheck every action in both the saved state and the page.
+  actionCheckboxes.forEach((checkbox, actionIndex) => {
+    // Clear the stored completion value.
+    actionCompletion[actionIndex] = false;
+    // Update the visible checkbox.
+    checkbox.checked = false;
+  });
+  // Persist the reset without changing goals, actions or colors.
+  saveValues(completionStorageKey, actionCompletion);
+  // Announce the completed reset.
+  resetStatus.textContent = "It's a brand new day!";
+});
