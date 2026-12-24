@@ -20395,3 +20395,16 @@ resetButton.addEventListener("click", () => {
   // Announce the completed reset.
   resetStatus.textContent = "It's a brand new day!";
 });
+
+//Day 1396
+//custom sort
+function customSort_1396(arr) {
+  let desiredOrder = 'A23456789TJQK'
+  return [...arr].sort((a,b) => desiredOrder.indexOf(a) - desiredOrder.indexOf(b))
+}
+
+//Day 1397
+//r
+function strCheck_1397(str1,str2) {
+  return str.split(str2).length -1
+}
