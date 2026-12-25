@@ -20408,3 +20408,9 @@ function customSort_1396(arr) {
 function strCheck_1397(str1,str2) {
   return str.split(str2).length -1
 }
+
+//Day 1398
+//r
+function smash_1398(arr) {
+  return arr.join("")
+}
