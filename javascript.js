@@ -20414,3 +20414,9 @@ function strCheck_1397(str1,str2) {
 function smash_1398(arr) {
   return arr.join("")
 }
+
+//Day 1399
+//r
+function merry(christmas) {
+  return christmas ? "Merry" : "Happy"
+}
