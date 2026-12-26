@@ -20420,3 +20420,10 @@ function smash_1398(arr) {
 function merry(christmas) {
   return christmas ? "Merry" : "Happy"
 }
+
+//Day 1400
+//r
+function roundIt_1400(n){
+  var [a, b] = n.toString().split('.')  //array destructuring puts the two array values into a and b
+  return a.length > b.length ? Math.floor(n) : a.length < b.length ? Math.ceil(n) : Math.floor(n);
+}
