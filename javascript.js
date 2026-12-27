@@ -20427,3 +20427,10 @@ function roundIt_1400(n){
   var [a, b] = n.toString().split('.')  //array destructuring puts the two array values into a and b
   return a.length > b.length ? Math.floor(n) : a.length < b.length ? Math.ceil(n) : Math.floor(n);
 }
+
+//Day 1401
+//r
+function fibonacciRecursion(num) {
+  if (num < 2) {return num}
+  else { return fibonacciRecursion(num - 2) + fibonacciRecursion(num - 1) }
+}
