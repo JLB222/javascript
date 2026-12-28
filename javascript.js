@@ -20430,7 +20430,13 @@ function roundIt_1400(n){
 
 //Day 1401
 //r
-function fibonacciRecursion(num) {
+function fibonacciRecursion_1401(num) {
   if (num < 2) {return num}
   else { return fibonacciRecursion(num - 2) + fibonacciRecursion(num - 1) }
+}
+
+//Day 1402
+//r
+function sumStr_1402(a,b) {
+  return String(Number(a) + Number(b))
 }
