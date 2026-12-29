@@ -20440,3 +20440,9 @@ function fibonacciRecursion_1401(num) {
 function sumStr_1402(a,b) {
   return String(Number(a) + Number(b))
 }
+
+//Day 1403
+//r
+function elapsedSeconds_1403(startDate, endDate){
+  return (endDate - startDate) / 1000
+}
