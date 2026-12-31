@@ -20446,3 +20446,9 @@ function sumStr_1402(a,b) {
 function elapsedSeconds_1403(startDate, endDate){
   return (endDate - startDate) / 1000
 }
+
+//Day 1404
+//r
+function disemVowel_1404(str) {
+  return str.replace(/[aeiou]/gi, "")
+}
