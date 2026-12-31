@@ -20452,3 +20452,13 @@ function elapsedSeconds_1403(startDate, endDate){
 function disemVowel_1404(str) {
   return str.replace(/[aeiou]/gi, "")
 }
+
+//Day 1405
+//r - Most sales
+function top3_1405(products, amounts, prices) {
+  return products
+    .map((el, i) => ({name: el, index: i, revenue: amounts[i] * prices[i]}))
+    .sort((a,b) => b.revenue - a.revenue || a.index - b.index)
+    .slice(0,3)
+    .map(el => el.name)
+}
