@@ -20462,3 +20462,6 @@ function top3_1405(products, amounts, prices) {
     .slice(0,3)
     .map(el => el.name)
 }
+
+//Day 1406
+//Happy New Year!
